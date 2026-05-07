@@ -1,0 +1,88 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #F5F5F5;
+    color: #1A1A1A;
+}
+
+/* HERO WITH BACKGROUND IMAGE */
+.hero {
+    background: linear-gradient(rgba(168, 105, 62, 0.8), rgba(48, 155, 66, 0.8)),
+                url("mosque.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero p {
+    color: #A8D5BA;
+}
+
+.hero button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #fa9702;
+    color: #014E0E;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.hero button:hover {
+    background: #CFA46A;
+}
+
+/* SECTIONS */
+section {
+    background: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+h2 {
+    color: #ebcc19;
+}
+
+/* SCHEDULE */
+.schedule ul {
+    list-style: none;
+    padding: 0;
+}
+
+.schedule li {
+    margin: 10px 0;
+}
+
+/* CTA */
+.cta button {
+    padding: 12px 25px;
+    background: #fa9702;
+    color: #014E0E;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.cta button:hover {
+    background: #f1af57;
+}
+
+/* FOOTER */
+footer {
+    background: #eca73e;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        padding: 60px 10px;
+    }
+}
